@@ -11,7 +11,7 @@ env:
 jobs:
 
   lint: 
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
@@ -22,7 +22,7 @@ jobs:
   build-php-fpm:
     needs: 
       - lint
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     permissions:
       contents: read
       packages: write
